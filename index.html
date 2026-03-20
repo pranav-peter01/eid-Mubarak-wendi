@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Eid Mubarak Wendy 💖</title>
+
+<style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #11998e, #38ef7d);
+        color: white;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .container {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        text-shadow: 0 0 10px #fff, 0 0 25px #00ffcc;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+        text-shadow: 0 0 8px #fff, 0 0 15px #00ffcc;
+    }
+
+    .btn {
+        padding: 12px 25px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        background: white;
+        color: #11998e;
+        position: absolute;
+        transition: 0.4s;
+        box-shadow: 0 0 15px #fff, 0 0 25px #00ffcc;
+    }
+
+    .icon {
+        position: absolute;
+        font-size: 24px;
+        animation: float 6s infinite ease-in-out;
+        opacity: 0.7;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+        100% { transform: translateY(0px); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating Eid Icons -->
+<div class="icon" style="top:10%; left:20%;">🌙</div>
+<div class="icon" style="top:30%; left:80%;">✨</div>
+<div class="icon" style="top:70%; left:10%;">🕌</div>
+<div class="icon" style="top:80%; left:70%;">🌙</div>
+
+<div class="container">
+    <h1>🌙 Eid Mubarak Wendy ✨</h1>
+
+    <p id="text">
+        Hey you… yes YOU 😌 <br><br>
+        I have something for you 👀
+    </p>
+
+    <button class="btn" id="btn" onclick="nextText()">Click Me 😏</button>
+</div>
+
+<script>
+    const messages = [
+        "May this beautiful day bring peace to your heart 💫",
+        "And fill your life with happiness and blessings ✨",
+        "And also unlimited 💵💵💵🤑🤑 😏🍛",
+        "Because Eid isn’t the same without you 🥺",
+        "💖 Besties forever 😌✨",
+        "Eid Mubarak Wendy 🌙💫"
+    ];
+
+    let index = 0;
+
+    function nextText() {
+        if (index < messages.length) {
+            document.getElementById("text").innerHTML += "<br><br>" + messages[index];
+            index++;
+        }
+
+        moveButton();
+    }
+
+    function moveButton() {
+        const btn = document.getElementById("btn");
+        btn.style.top = Math.random() * (window.innerHeight - 60) + "px";
+        btn.style.left = Math.random() * (window.innerWidth - 120) + "px";
+    }
+
+    moveButton();
+</script>
+
+</body>
+</html>
